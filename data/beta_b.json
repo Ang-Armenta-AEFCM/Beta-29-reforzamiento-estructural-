@@ -1,0 +1,1768 @@
+{
+  "years": [
+    "mat_2024_2025",
+    "mat_2025_2026",
+    "mat_2026_2027",
+    "mat_2027_2028",
+    "mat_2028_2029",
+    "mat_2029_2030",
+    "mat_2030_2031",
+    "mat_2031_2032",
+    "mat_2032_2033",
+    "mat_2033_2034",
+    "mat_2034_2035",
+    "mat_2035_2036"
+  ],
+  "inmuebles": [
+    {
+      "no_beta": 1,
+      "codigo_dga": "IP144",
+      "idinmueble": "801649",
+      "inmueble": "FRANCISCO JAVIER MINA",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.378453,
+      "lon": -99.069845,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900700010411",
+      "proyecciones": {
+        "mat_2024_2025": 864,
+        "mat_2025_2026": 848,
+        "mat_2026_2027": 834,
+        "mat_2027_2028": 819,
+        "mat_2028_2029": 804,
+        "mat_2029_2030": 790,
+        "mat_2030_2031": 776,
+        "mat_2031_2032": 762,
+        "mat_2032_2033": 749,
+        "mat_2033_2034": 735,
+        "mat_2034_2035": 722,
+        "mat_2035_2036": 710
+      },
+      "cambio_total": -154,
+      "cambio_pct": -17.82,
+      "ccts": [
+        {
+          "cct": "09DES0163S",
+          "turno": "MATUTINO",
+          "nombre": "FRANCISCO JAVIER MINA",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 667,
+            "mat_2025_2026": 655,
+            "mat_2026_2027": 644,
+            "mat_2027_2028": 632,
+            "mat_2028_2029": 621,
+            "mat_2029_2030": 610,
+            "mat_2030_2031": 599,
+            "mat_2031_2032": 588,
+            "mat_2032_2033": 578,
+            "mat_2033_2034": 567,
+            "mat_2034_2035": 557,
+            "mat_2035_2036": 548
+          }
+        },
+        {
+          "cct": "09DES4163T",
+          "turno": "VESPERTINO",
+          "nombre": "FRANCISCO JAVIER MINA",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 197,
+            "mat_2025_2026": 193,
+            "mat_2026_2027": 190,
+            "mat_2027_2028": 187,
+            "mat_2028_2029": 183,
+            "mat_2029_2030": 180,
+            "mat_2030_2031": 177,
+            "mat_2031_2032": 174,
+            "mat_2032_2033": 171,
+            "mat_2033_2034": 168,
+            "mat_2034_2035": 165,
+            "mat_2035_2036": 162
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 2,
+      "codigo_dga": "IP231",
+      "idinmueble": "801732",
+      "inmueble": "JULIO VERNE",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.333902,
+      "lon": -99.05112,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900700014043",
+      "proyecciones": {
+        "mat_2024_2025": 1154,
+        "mat_2025_2026": 1134,
+        "mat_2026_2027": 1114,
+        "mat_2027_2028": 1094,
+        "mat_2028_2029": 1075,
+        "mat_2029_2030": 1056,
+        "mat_2030_2031": 1037,
+        "mat_2031_2032": 1019,
+        "mat_2032_2033": 1000,
+        "mat_2033_2034": 983,
+        "mat_2034_2035": 965,
+        "mat_2035_2036": 948
+      },
+      "cambio_total": -206,
+      "cambio_pct": -17.85,
+      "ccts": [
+        {
+          "cct": "09DES0287A",
+          "turno": "MATUTINO",
+          "nombre": "JULIO VERNE",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 649,
+            "mat_2025_2026": 638,
+            "mat_2026_2027": 627,
+            "mat_2027_2028": 615,
+            "mat_2028_2029": 605,
+            "mat_2029_2030": 594,
+            "mat_2030_2031": 583,
+            "mat_2031_2032": 573,
+            "mat_2032_2033": 562,
+            "mat_2033_2034": 553,
+            "mat_2034_2035": 543,
+            "mat_2035_2036": 533
+          }
+        },
+        {
+          "cct": "09DES4287B",
+          "turno": "VESPERTINO",
+          "nombre": "JULIO VERNE",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 505,
+            "mat_2025_2026": 496,
+            "mat_2026_2027": 487,
+            "mat_2027_2028": 479,
+            "mat_2028_2029": 470,
+            "mat_2029_2030": 462,
+            "mat_2030_2031": 454,
+            "mat_2031_2032": 446,
+            "mat_2032_2033": 438,
+            "mat_2033_2034": 430,
+            "mat_2034_2035": 422,
+            "mat_2035_2036": 415
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 3,
+      "codigo_dga": "TP051",
+      "idinmueble": "802416",
+      "inmueble": "IGNACIO RODRÍGUEZ GALVAN",
+      "alcaldia": "Tlalpan",
+      "nivel": "Primaria",
+      "lat": 19.28742,
+      "lon": -99.16513,
+      "principal": "Primaria",
+      "cvegeo_ageb": "0901200010958",
+      "proyecciones": {
+        "mat_2024_2025": 395,
+        "mat_2025_2026": 387,
+        "mat_2026_2027": 380,
+        "mat_2027_2028": 372,
+        "mat_2028_2029": 364,
+        "mat_2029_2030": 356,
+        "mat_2030_2031": 349,
+        "mat_2031_2032": 342,
+        "mat_2032_2033": 335,
+        "mat_2033_2034": 328,
+        "mat_2034_2035": 322,
+        "mat_2035_2036": 315
+      },
+      "cambio_total": -80,
+      "cambio_pct": -20.25,
+      "ccts": [
+        {
+          "cct": "09DPR2016C",
+          "turno": "MATUTINO",
+          "nombre": "IGNACIO RODRÍGUEZ GALVAN",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 304,
+            "mat_2025_2026": 298,
+            "mat_2026_2027": 292,
+            "mat_2027_2028": 286,
+            "mat_2028_2029": 280,
+            "mat_2029_2030": 274,
+            "mat_2030_2031": 269,
+            "mat_2031_2032": 263,
+            "mat_2032_2033": 258,
+            "mat_2033_2034": 252,
+            "mat_2034_2035": 248,
+            "mat_2035_2036": 242
+          }
+        },
+        {
+          "cct": "09DPR2014E",
+          "turno": "VESPERTINO",
+          "nombre": "IGNACIO RODRÍGUEZ GALVAN",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 85,
+            "mat_2025_2026": 83,
+            "mat_2026_2027": 82,
+            "mat_2027_2028": 80,
+            "mat_2028_2029": 78,
+            "mat_2029_2030": 77,
+            "mat_2030_2031": 75,
+            "mat_2031_2032": 74,
+            "mat_2032_2033": 72,
+            "mat_2033_2034": 71,
+            "mat_2034_2035": 69,
+            "mat_2035_2036": 68
+          }
+        },
+        {
+          "cct": "09DBN0069V",
+          "turno": "NOCTURNO",
+          "nombre": "IGNACIO RODRIGUEZ GALVAN",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 6,
+            "mat_2025_2026": 6,
+            "mat_2026_2027": 6,
+            "mat_2027_2028": 6,
+            "mat_2028_2029": 6,
+            "mat_2029_2030": 5,
+            "mat_2030_2031": 5,
+            "mat_2031_2032": 5,
+            "mat_2032_2033": 5,
+            "mat_2033_2034": 5,
+            "mat_2034_2035": 5,
+            "mat_2035_2036": 5
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 4,
+      "codigo_dga": "IP048",
+      "idinmueble": "801553",
+      "inmueble": "CAM 38 ALEXANDER GRAHAM BELL",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Especial - CAM",
+      "lat": 19.373486,
+      "lon": -99.057435,
+      "principal": "Especial - CAM",
+      "cvegeo_ageb": "0900700014594",
+      "proyecciones": {
+        "mat_2024_2025": 156,
+        "mat_2025_2026": 162,
+        "mat_2026_2027": 167,
+        "mat_2027_2028": 173,
+        "mat_2028_2029": 180,
+        "mat_2029_2030": 186,
+        "mat_2030_2031": 193,
+        "mat_2031_2032": 200,
+        "mat_2032_2033": 207,
+        "mat_2033_2034": 214,
+        "mat_2034_2035": 222,
+        "mat_2035_2036": 229
+      },
+      "cambio_total": 73,
+      "cambio_pct": 46.79,
+      "ccts": [
+        {
+          "cct": "09DML0047R",
+          "turno": "TIEMPO COMPLETO",
+          "nombre": "CAM 38 ALEXANDER GRAHAM BELL",
+          "nivel": "Especial - CAM",
+          "proyecciones": {
+            "mat_2024_2025": 156,
+            "mat_2025_2026": 162,
+            "mat_2026_2027": 167,
+            "mat_2027_2028": 173,
+            "mat_2028_2029": 180,
+            "mat_2029_2030": 186,
+            "mat_2030_2031": 193,
+            "mat_2031_2032": 200,
+            "mat_2032_2033": 207,
+            "mat_2033_2034": 214,
+            "mat_2034_2035": 222,
+            "mat_2035_2036": 229
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 5,
+      "codigo_dga": "IP037",
+      "idinmueble": "801543",
+      "inmueble": "BEATRIZ DE LA FUENTE",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Primaria",
+      "lat": 19.327824,
+      "lon": -99.023783,
+      "principal": "Primaria",
+      "cvegeo_ageb": "0900700015075",
+      "proyecciones": {
+        "mat_2024_2025": 334,
+        "mat_2025_2026": 327,
+        "mat_2026_2027": 320,
+        "mat_2027_2028": 313,
+        "mat_2028_2029": 305,
+        "mat_2029_2030": 298,
+        "mat_2030_2031": 292,
+        "mat_2031_2032": 286,
+        "mat_2032_2033": 279,
+        "mat_2033_2034": 272,
+        "mat_2034_2035": 267,
+        "mat_2035_2036": 261
+      },
+      "cambio_total": -73,
+      "cambio_pct": -21.86,
+      "ccts": [
+        {
+          "cct": "09DPR5124E",
+          "turno": "TIEMPO COMPLETO",
+          "nombre": "BEATRIZ DE LA FUENTE",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 334,
+            "mat_2025_2026": 327,
+            "mat_2026_2027": 320,
+            "mat_2027_2028": 313,
+            "mat_2028_2029": 305,
+            "mat_2029_2030": 298,
+            "mat_2030_2031": 292,
+            "mat_2031_2032": 286,
+            "mat_2032_2033": 279,
+            "mat_2033_2034": 272,
+            "mat_2034_2035": 267,
+            "mat_2035_2036": 261
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 6,
+      "codigo_dga": "CY125",
+      "idinmueble": "800603",
+      "inmueble": "ESCUELA SECUNDARIA TÉCNICA 43",
+      "alcaldia": "Coyoacán",
+      "nivel": "Secundaria",
+      "lat": 19.320135,
+      "lon": -99.127063,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900300010906",
+      "proyecciones": {
+        "mat_2024_2025": 1416,
+        "mat_2025_2026": 1382,
+        "mat_2026_2027": 1348,
+        "mat_2027_2028": 1316,
+        "mat_2028_2029": 1283,
+        "mat_2029_2030": 1252,
+        "mat_2030_2031": 1222,
+        "mat_2031_2032": 1192,
+        "mat_2032_2033": 1163,
+        "mat_2033_2034": 1134,
+        "mat_2034_2035": 1107,
+        "mat_2035_2036": 1080
+      },
+      "cambio_total": -336,
+      "cambio_pct": -23.73,
+      "ccts": [
+        {
+          "cct": "09DST0043Y",
+          "turno": "MATUTINO | VESPERTINO",
+          "nombre": "ESCUELA SECUNDARIA TÉCNICA 43",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 1416,
+            "mat_2025_2026": 1382,
+            "mat_2026_2027": 1348,
+            "mat_2027_2028": 1316,
+            "mat_2028_2029": 1283,
+            "mat_2029_2030": 1252,
+            "mat_2030_2031": 1222,
+            "mat_2031_2032": 1192,
+            "mat_2032_2033": 1163,
+            "mat_2033_2034": 1134,
+            "mat_2034_2035": 1107,
+            "mat_2035_2036": 1080
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 7,
+      "codigo_dga": "CT069",
+      "idinmueble": "800786",
+      "inmueble": "ESCUELA SECUNDARIA TÉCNICA 2",
+      "alcaldia": "Cuauhtémoc",
+      "nivel": "Secundaria",
+      "lat": 19.439468,
+      "lon": -99.140074,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "090150001063A",
+      "proyecciones": {
+        "mat_2024_2025": 373,
+        "mat_2025_2026": 364,
+        "mat_2026_2027": 355,
+        "mat_2027_2028": 346,
+        "mat_2028_2029": 337,
+        "mat_2029_2030": 329,
+        "mat_2030_2031": 321,
+        "mat_2031_2032": 313,
+        "mat_2032_2033": 305,
+        "mat_2033_2034": 298,
+        "mat_2034_2035": 290,
+        "mat_2035_2036": 284
+      },
+      "cambio_total": -89,
+      "cambio_pct": -23.86,
+      "ccts": [
+        {
+          "cct": "09DST0002Y",
+          "turno": "JORNADA AMPLIADA",
+          "nombre": "ESCUELA SECUNDARIA TÉCNICA 2",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 373,
+            "mat_2025_2026": 364,
+            "mat_2026_2027": 355,
+            "mat_2027_2028": 346,
+            "mat_2028_2029": 337,
+            "mat_2029_2030": 329,
+            "mat_2030_2031": 321,
+            "mat_2031_2032": 313,
+            "mat_2032_2033": 305,
+            "mat_2033_2034": 298,
+            "mat_2034_2035": 290,
+            "mat_2035_2036": 284
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 8,
+      "codigo_dga": "CT120",
+      "idinmueble": "800836",
+      "inmueble": "JOAQUIN GARCÍA ICAZBALCETA",
+      "alcaldia": "Cuauhtémoc",
+      "nivel": "Primaria",
+      "lat": 19.427526,
+      "lon": -99.131229,
+      "principal": "Primaria",
+      "cvegeo_ageb": "0901500010907",
+      "proyecciones": {
+        "mat_2024_2025": 281,
+        "mat_2025_2026": 273,
+        "mat_2026_2027": 266,
+        "mat_2027_2028": 258,
+        "mat_2028_2029": 251,
+        "mat_2029_2030": 244,
+        "mat_2030_2031": 238,
+        "mat_2031_2032": 231,
+        "mat_2032_2033": 225,
+        "mat_2033_2034": 218,
+        "mat_2034_2035": 213,
+        "mat_2035_2036": 206
+      },
+      "cambio_total": -75,
+      "cambio_pct": -26.69,
+      "ccts": [
+        {
+          "cct": "09DPR2491F",
+          "turno": "MATUTINO",
+          "nombre": "JOAQUIN GARCÍA ICAZBALCETA",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 192,
+            "mat_2025_2026": 187,
+            "mat_2026_2027": 182,
+            "mat_2027_2028": 176,
+            "mat_2028_2029": 172,
+            "mat_2029_2030": 167,
+            "mat_2030_2031": 163,
+            "mat_2031_2032": 158,
+            "mat_2032_2033": 154,
+            "mat_2033_2034": 149,
+            "mat_2034_2035": 146,
+            "mat_2035_2036": 141
+          }
+        },
+        {
+          "cct": "09DPR2490G",
+          "turno": "VESPERTINO",
+          "nombre": "JOAQUIN GARCÍA ICAZBALCETA",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 89,
+            "mat_2025_2026": 86,
+            "mat_2026_2027": 84,
+            "mat_2027_2028": 82,
+            "mat_2028_2029": 79,
+            "mat_2029_2030": 77,
+            "mat_2030_2031": 75,
+            "mat_2031_2032": 73,
+            "mat_2032_2033": 71,
+            "mat_2033_2034": 69,
+            "mat_2034_2035": 67,
+            "mat_2035_2036": 65
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 9,
+      "codigo_dga": "CY007",
+      "idinmueble": "800491",
+      "inmueble": "AMELIA ARELLANO",
+      "alcaldia": "Coyoacán",
+      "nivel": "Preescolar",
+      "lat": 19.309899,
+      "lon": -99.108362,
+      "principal": "Preescolar",
+      "cvegeo_ageb": "090030001150A",
+      "proyecciones": {
+        "mat_2024_2025": 48,
+        "mat_2025_2026": 46,
+        "mat_2026_2027": 44,
+        "mat_2027_2028": 42,
+        "mat_2028_2029": 40,
+        "mat_2029_2030": 38,
+        "mat_2030_2031": 37,
+        "mat_2031_2032": 35,
+        "mat_2032_2033": 34,
+        "mat_2033_2034": 32,
+        "mat_2034_2035": 31,
+        "mat_2035_2036": 30
+      },
+      "cambio_total": -18,
+      "cambio_pct": -37.5,
+      "ccts": [
+        {
+          "cct": "09DJN0342U",
+          "turno": "JORNADA AMPLIADA",
+          "nombre": "AMELIA ARELLANO",
+          "nivel": "Preescolar",
+          "proyecciones": {
+            "mat_2024_2025": 48,
+            "mat_2025_2026": 46,
+            "mat_2026_2027": 44,
+            "mat_2027_2028": 42,
+            "mat_2028_2029": 40,
+            "mat_2029_2030": 38,
+            "mat_2030_2031": 37,
+            "mat_2031_2032": 35,
+            "mat_2032_2033": 34,
+            "mat_2033_2034": 32,
+            "mat_2034_2035": 31,
+            "mat_2035_2036": 30
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 10,
+      "codigo_dga": "CY053",
+      "idinmueble": "800533",
+      "inmueble": "JOSÉ SANTOS VALDEZ",
+      "alcaldia": "Coyoacán",
+      "nivel": "Primaria",
+      "lat": 19.320136,
+      "lon": -99.100854,
+      "principal": "Primaria",
+      "cvegeo_ageb": "0900300011463",
+      "proyecciones": {
+        "mat_2024_2025": 171,
+        "mat_2025_2026": 167,
+        "mat_2026_2027": 162,
+        "mat_2027_2028": 158,
+        "mat_2028_2029": 153,
+        "mat_2029_2030": 150,
+        "mat_2030_2031": 145,
+        "mat_2031_2032": 141,
+        "mat_2032_2033": 138,
+        "mat_2033_2034": 134,
+        "mat_2034_2035": 130,
+        "mat_2035_2036": 127
+      },
+      "cambio_total": -44,
+      "cambio_pct": -25.73,
+      "ccts": [
+        {
+          "cct": "09DPR5098X",
+          "turno": "TIEMPO COMPLETO",
+          "nombre": "JOSÉ SANTOS VALDEZ",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 171,
+            "mat_2025_2026": 167,
+            "mat_2026_2027": 162,
+            "mat_2027_2028": 158,
+            "mat_2028_2029": 153,
+            "mat_2029_2030": 150,
+            "mat_2030_2031": 145,
+            "mat_2031_2032": 141,
+            "mat_2032_2033": 138,
+            "mat_2033_2034": 134,
+            "mat_2034_2035": 130,
+            "mat_2035_2036": 127
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 11,
+      "codigo_dga": "IP012",
+      "idinmueble": "801518",
+      "inmueble": "ALBERTO EINSTEIN",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Primaria",
+      "lat": 19.342198,
+      "lon": -98.999311,
+      "principal": "Primaria",
+      "cvegeo_ageb": "0900700013115",
+      "proyecciones": {
+        "mat_2024_2025": 886,
+        "mat_2025_2026": 866,
+        "mat_2026_2027": 847,
+        "mat_2027_2028": 828,
+        "mat_2028_2029": 809,
+        "mat_2029_2030": 791,
+        "mat_2030_2031": 774,
+        "mat_2031_2032": 757,
+        "mat_2032_2033": 740,
+        "mat_2033_2034": 723,
+        "mat_2034_2035": 707,
+        "mat_2035_2036": 691
+      },
+      "cambio_total": -195,
+      "cambio_pct": -22.01,
+      "ccts": [
+        {
+          "cct": "09DPR3138U",
+          "turno": "MATUTINO",
+          "nombre": "ALBERTO EINSTEIN",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 577,
+            "mat_2025_2026": 564,
+            "mat_2026_2027": 552,
+            "mat_2027_2028": 539,
+            "mat_2028_2029": 527,
+            "mat_2029_2030": 515,
+            "mat_2030_2031": 504,
+            "mat_2031_2032": 493,
+            "mat_2032_2033": 482,
+            "mat_2033_2034": 471,
+            "mat_2034_2035": 460,
+            "mat_2035_2036": 450
+          }
+        },
+        {
+          "cct": "09DPR3032A",
+          "turno": "VESPERTINO",
+          "nombre": "ALBERTO EINSTEIN",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 309,
+            "mat_2025_2026": 302,
+            "mat_2026_2027": 295,
+            "mat_2027_2028": 289,
+            "mat_2028_2029": 282,
+            "mat_2029_2030": 276,
+            "mat_2030_2031": 270,
+            "mat_2031_2032": 264,
+            "mat_2032_2033": 258,
+            "mat_2033_2034": 252,
+            "mat_2034_2035": 247,
+            "mat_2035_2036": 241
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 12,
+      "codigo_dga": "IP026",
+      "idinmueble": "801532",
+      "inmueble": "ANTONIO SEMIONOVICH MAKARENKO",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.307392,
+      "lon": -99.081396,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900700012070",
+      "proyecciones": {
+        "mat_2024_2025": 773,
+        "mat_2025_2026": 759,
+        "mat_2026_2027": 745,
+        "mat_2027_2028": 733,
+        "mat_2028_2029": 720,
+        "mat_2029_2030": 707,
+        "mat_2030_2031": 694,
+        "mat_2031_2032": 682,
+        "mat_2032_2033": 670,
+        "mat_2033_2034": 658,
+        "mat_2034_2035": 646,
+        "mat_2035_2036": 635
+      },
+      "cambio_total": -138,
+      "cambio_pct": -17.85,
+      "ccts": [
+        {
+          "cct": "09DES0255I",
+          "turno": "MATUTINO",
+          "nombre": "ANTONIO SEMIONOVICH MAKARENKO",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 626,
+            "mat_2025_2026": 615,
+            "mat_2026_2027": 603,
+            "mat_2027_2028": 594,
+            "mat_2028_2029": 583,
+            "mat_2029_2030": 573,
+            "mat_2030_2031": 562,
+            "mat_2031_2032": 552,
+            "mat_2032_2033": 543,
+            "mat_2033_2034": 533,
+            "mat_2034_2035": 523,
+            "mat_2035_2036": 514
+          }
+        },
+        {
+          "cct": "09DES4255J",
+          "turno": "VESPERTINO",
+          "nombre": "ANTONIO SEMIONOVICH MAKARENKO",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 147,
+            "mat_2025_2026": 144,
+            "mat_2026_2027": 142,
+            "mat_2027_2028": 139,
+            "mat_2028_2029": 137,
+            "mat_2029_2030": 134,
+            "mat_2030_2031": 132,
+            "mat_2031_2032": 130,
+            "mat_2032_2033": 127,
+            "mat_2033_2034": 125,
+            "mat_2034_2035": 123,
+            "mat_2035_2036": 121
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 13,
+      "codigo_dga": "IP049",
+      "idinmueble": "801554",
+      "inmueble": "CAM NO. 51",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Especial - CAM",
+      "lat": 19.325338,
+      "lon": -99.050518,
+      "principal": "Especial - CAM",
+      "cvegeo_ageb": "0900700014202",
+      "proyecciones": {
+        "mat_2024_2025": 187,
+        "mat_2025_2026": 194,
+        "mat_2026_2027": 201,
+        "mat_2027_2028": 208,
+        "mat_2028_2029": 215,
+        "mat_2029_2030": 223,
+        "mat_2030_2031": 231,
+        "mat_2031_2032": 239,
+        "mat_2032_2033": 248,
+        "mat_2033_2034": 257,
+        "mat_2034_2035": 266,
+        "mat_2035_2036": 275
+      },
+      "cambio_total": 88,
+      "cambio_pct": 47.06,
+      "ccts": [
+        {
+          "cct": "09DML0043V",
+          "turno": "MATUTINO",
+          "nombre": "CAM NO. 51",
+          "nivel": "Especial - CAM",
+          "proyecciones": {
+            "mat_2024_2025": 125,
+            "mat_2025_2026": 130,
+            "mat_2026_2027": 134,
+            "mat_2027_2028": 139,
+            "mat_2028_2029": 144,
+            "mat_2029_2030": 149,
+            "mat_2030_2031": 154,
+            "mat_2031_2032": 160,
+            "mat_2032_2033": 166,
+            "mat_2033_2034": 172,
+            "mat_2034_2035": 178,
+            "mat_2035_2036": 184
+          }
+        },
+        {
+          "cct": "09DML0044U",
+          "turno": "VESPERTINO",
+          "nombre": "CAM NO. 51",
+          "nivel": "Especial - CAM",
+          "proyecciones": {
+            "mat_2024_2025": 62,
+            "mat_2025_2026": 64,
+            "mat_2026_2027": 67,
+            "mat_2027_2028": 69,
+            "mat_2028_2029": 71,
+            "mat_2029_2030": 74,
+            "mat_2030_2031": 77,
+            "mat_2031_2032": 79,
+            "mat_2032_2033": 82,
+            "mat_2033_2034": 85,
+            "mat_2034_2035": 88,
+            "mat_2035_2036": 91
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 14,
+      "codigo_dga": "IP085",
+      "idinmueble": "801590",
+      "inmueble": "CUITLAHUAC",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.366716,
+      "lon": -99.09221,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900700010746",
+      "proyecciones": {
+        "mat_2024_2025": 378,
+        "mat_2025_2026": 371,
+        "mat_2026_2027": 364,
+        "mat_2027_2028": 358,
+        "mat_2028_2029": 352,
+        "mat_2029_2030": 346,
+        "mat_2030_2031": 340,
+        "mat_2031_2032": 334,
+        "mat_2032_2033": 328,
+        "mat_2033_2034": 322,
+        "mat_2034_2035": 316,
+        "mat_2035_2036": 311
+      },
+      "cambio_total": -67,
+      "cambio_pct": -17.72,
+      "ccts": [
+        {
+          "cct": "09DES0119E",
+          "turno": "JORNADA AMPLIADA",
+          "nombre": "CUITLAHUAC",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 378,
+            "mat_2025_2026": 371,
+            "mat_2026_2027": 364,
+            "mat_2027_2028": 358,
+            "mat_2028_2029": 352,
+            "mat_2029_2030": 346,
+            "mat_2030_2031": 340,
+            "mat_2031_2032": 334,
+            "mat_2032_2033": 328,
+            "mat_2033_2034": 322,
+            "mat_2034_2035": 316,
+            "mat_2035_2036": 311
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 15,
+      "codigo_dga": "IP107",
+      "idinmueble": "801612",
+      "inmueble": "ENRIQUE O. ARAGON",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.35951,
+      "lon": -99.095527,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900700010977",
+      "proyecciones": {
+        "mat_2024_2025": 751,
+        "mat_2025_2026": 738,
+        "mat_2026_2027": 724,
+        "mat_2027_2028": 712,
+        "mat_2028_2029": 699,
+        "mat_2029_2030": 687,
+        "mat_2030_2031": 674,
+        "mat_2031_2032": 663,
+        "mat_2032_2033": 651,
+        "mat_2033_2034": 639,
+        "mat_2034_2035": 628,
+        "mat_2035_2036": 617
+      },
+      "cambio_total": -134,
+      "cambio_pct": -17.84,
+      "ccts": [
+        {
+          "cct": "09DES0022T",
+          "turno": "MATUTINO",
+          "nombre": "ENRIQUE O. ARAGON",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 574,
+            "mat_2025_2026": 564,
+            "mat_2026_2027": 553,
+            "mat_2027_2028": 544,
+            "mat_2028_2029": 534,
+            "mat_2029_2030": 525,
+            "mat_2030_2031": 515,
+            "mat_2031_2032": 507,
+            "mat_2032_2033": 498,
+            "mat_2033_2034": 488,
+            "mat_2034_2035": 480,
+            "mat_2035_2036": 472
+          }
+        },
+        {
+          "cct": "09DES4022U",
+          "turno": "VESPERTINO",
+          "nombre": "ENRIQUE O. ARAGON",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 177,
+            "mat_2025_2026": 174,
+            "mat_2026_2027": 171,
+            "mat_2027_2028": 168,
+            "mat_2028_2029": 165,
+            "mat_2029_2030": 162,
+            "mat_2030_2031": 159,
+            "mat_2031_2032": 156,
+            "mat_2032_2033": 153,
+            "mat_2033_2034": 151,
+            "mat_2034_2035": 148,
+            "mat_2035_2036": 145
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 16,
+      "codigo_dga": "IP114",
+      "idinmueble": "801619",
+      "inmueble": "ESCUELA SECUNDARIA TÉCNICA 110",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.326698,
+      "lon": -99.02608,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900700014240",
+      "proyecciones": {
+        "mat_2024_2025": 1045,
+        "mat_2025_2026": 1027,
+        "mat_2026_2027": 1008,
+        "mat_2027_2028": 990,
+        "mat_2028_2029": 972,
+        "mat_2029_2030": 956,
+        "mat_2030_2031": 938,
+        "mat_2031_2032": 922,
+        "mat_2032_2033": 905,
+        "mat_2033_2034": 890,
+        "mat_2034_2035": 874,
+        "mat_2035_2036": 858
+      },
+      "cambio_total": -187,
+      "cambio_pct": -17.89,
+      "ccts": [
+        {
+          "cct": "09DST0110F",
+          "turno": "MATUTINO | VESPERTINO",
+          "nombre": "ESCUELA SECUNDARIA TÉCNICA 110",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 1045,
+            "mat_2025_2026": 1027,
+            "mat_2026_2027": 1008,
+            "mat_2027_2028": 990,
+            "mat_2028_2029": 972,
+            "mat_2029_2030": 956,
+            "mat_2030_2031": 938,
+            "mat_2031_2032": 922,
+            "mat_2032_2033": 905,
+            "mat_2033_2034": 890,
+            "mat_2034_2035": 874,
+            "mat_2035_2036": 858
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 17,
+      "codigo_dga": "IP127",
+      "idinmueble": "801632",
+      "inmueble": "ESCUELA SECUNDARIA TÉCNICA 91",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.36254,
+      "lon": -99.067149,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900700011015",
+      "proyecciones": {
+        "mat_2024_2025": 1109,
+        "mat_2025_2026": 1090,
+        "mat_2026_2027": 1070,
+        "mat_2027_2028": 1051,
+        "mat_2028_2029": 1033,
+        "mat_2029_2030": 1014,
+        "mat_2030_2031": 997,
+        "mat_2031_2032": 978,
+        "mat_2032_2033": 962,
+        "mat_2033_2034": 944,
+        "mat_2034_2035": 928,
+        "mat_2035_2036": 911
+      },
+      "cambio_total": -198,
+      "cambio_pct": -17.85,
+      "ccts": [
+        {
+          "cct": "09DST0091H",
+          "turno": "MATUTINO | VESPERTINO",
+          "nombre": "ESCUELA SECUNDARIA TÉCNICA 91",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 1109,
+            "mat_2025_2026": 1090,
+            "mat_2026_2027": 1070,
+            "mat_2027_2028": 1051,
+            "mat_2028_2029": 1033,
+            "mat_2029_2030": 1014,
+            "mat_2030_2031": 997,
+            "mat_2031_2032": 978,
+            "mat_2032_2033": 962,
+            "mat_2033_2034": 944,
+            "mat_2034_2035": 928,
+            "mat_2035_2036": 911
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 18,
+      "codigo_dga": "IP153",
+      "idinmueble": "801658",
+      "inmueble": "GENARO GARCÍA",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Primaria",
+      "lat": 19.310881,
+      "lon": -99.073787,
+      "principal": "Primaria",
+      "cvegeo_ageb": "090070001209A",
+      "proyecciones": {
+        "mat_2024_2025": 693,
+        "mat_2025_2026": 677,
+        "mat_2026_2027": 662,
+        "mat_2027_2028": 648,
+        "mat_2028_2029": 633,
+        "mat_2029_2030": 619,
+        "mat_2030_2031": 605,
+        "mat_2031_2032": 591,
+        "mat_2032_2033": 578,
+        "mat_2033_2034": 565,
+        "mat_2034_2035": 552,
+        "mat_2035_2036": 540
+      },
+      "cambio_total": -153,
+      "cambio_pct": -22.08,
+      "ccts": [
+        {
+          "cct": "09DPR0051V",
+          "turno": "MATUTINO",
+          "nombre": "GENARO GARCÍA",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 498,
+            "mat_2025_2026": 487,
+            "mat_2026_2027": 476,
+            "mat_2027_2028": 466,
+            "mat_2028_2029": 455,
+            "mat_2029_2030": 445,
+            "mat_2030_2031": 435,
+            "mat_2031_2032": 425,
+            "mat_2032_2033": 415,
+            "mat_2033_2034": 406,
+            "mat_2034_2035": 397,
+            "mat_2035_2036": 388
+          }
+        },
+        {
+          "cct": "09DPR4155R",
+          "turno": "VESPERTINO",
+          "nombre": "GENARO GARCÍA",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 195,
+            "mat_2025_2026": 190,
+            "mat_2026_2027": 186,
+            "mat_2027_2028": 182,
+            "mat_2028_2029": 178,
+            "mat_2029_2030": 174,
+            "mat_2030_2031": 170,
+            "mat_2031_2032": 166,
+            "mat_2032_2033": 163,
+            "mat_2033_2034": 159,
+            "mat_2034_2035": 155,
+            "mat_2035_2036": 152
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 19,
+      "codigo_dga": "IP164",
+      "idinmueble": "801669",
+      "inmueble": "GUILLERMO PRIETO",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Preescolar",
+      "lat": 19.354803,
+      "lon": -98.996942,
+      "principal": "Preescolar",
+      "cvegeo_ageb": "090070001262A",
+      "proyecciones": {
+        "mat_2024_2025": 270,
+        "mat_2025_2026": 259,
+        "mat_2026_2027": 249,
+        "mat_2027_2028": 240,
+        "mat_2028_2029": 231,
+        "mat_2029_2030": 221,
+        "mat_2030_2031": 213,
+        "mat_2031_2032": 204,
+        "mat_2032_2033": 197,
+        "mat_2033_2034": 190,
+        "mat_2034_2035": 182,
+        "mat_2035_2036": 175
+      },
+      "cambio_total": -95,
+      "cambio_pct": -35.19,
+      "ccts": [
+        {
+          "cct": "09DJN0457V",
+          "turno": "MATUTINO",
+          "nombre": "GUILLERMO PRIETO",
+          "nivel": "Preescolar",
+          "proyecciones": {
+            "mat_2024_2025": 185,
+            "mat_2025_2026": 177,
+            "mat_2026_2027": 171,
+            "mat_2027_2028": 164,
+            "mat_2028_2029": 158,
+            "mat_2029_2030": 151,
+            "mat_2030_2031": 146,
+            "mat_2031_2032": 140,
+            "mat_2032_2033": 135,
+            "mat_2033_2034": 130,
+            "mat_2034_2035": 125,
+            "mat_2035_2036": 120
+          }
+        },
+        {
+          "cct": "09DJN1423L",
+          "turno": "VESPERTINO",
+          "nombre": "GUILLERMO PRIETO",
+          "nivel": "Preescolar",
+          "proyecciones": {
+            "mat_2024_2025": 85,
+            "mat_2025_2026": 82,
+            "mat_2026_2027": 78,
+            "mat_2027_2028": 76,
+            "mat_2028_2029": 73,
+            "mat_2029_2030": 70,
+            "mat_2030_2031": 67,
+            "mat_2031_2032": 64,
+            "mat_2032_2033": 62,
+            "mat_2033_2034": 60,
+            "mat_2034_2035": 57,
+            "mat_2035_2036": 55
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 20,
+      "codigo_dga": "IP170",
+      "idinmueble": "801675",
+      "inmueble": "HERMENEGILDO GALEANA",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.367844,
+      "lon": -99.079475,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900700013651",
+      "proyecciones": {
+        "mat_2024_2025": 376,
+        "mat_2025_2026": 370,
+        "mat_2026_2027": 363,
+        "mat_2027_2028": 357,
+        "mat_2028_2029": 350,
+        "mat_2029_2030": 344,
+        "mat_2030_2031": 337,
+        "mat_2031_2032": 332,
+        "mat_2032_2033": 325,
+        "mat_2033_2034": 320,
+        "mat_2034_2035": 314,
+        "mat_2035_2036": 309
+      },
+      "cambio_total": -67,
+      "cambio_pct": -17.82,
+      "ccts": [
+        {
+          "cct": "09DES0225O",
+          "turno": "JORNADA AMPLIADA",
+          "nombre": "HERMENEGILDO GALEANA",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 376,
+            "mat_2025_2026": 370,
+            "mat_2026_2027": 363,
+            "mat_2027_2028": 357,
+            "mat_2028_2029": 350,
+            "mat_2029_2030": 344,
+            "mat_2030_2031": 337,
+            "mat_2031_2032": 332,
+            "mat_2032_2033": 325,
+            "mat_2033_2034": 320,
+            "mat_2034_2035": 314,
+            "mat_2035_2036": 309
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 21,
+      "codigo_dga": "IP205",
+      "idinmueble": "801706",
+      "inmueble": "JESÚS NARVAEZ GALDEANO",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Primaria",
+      "lat": 19.329808,
+      "lon": -99.058361,
+      "principal": "Primaria",
+      "cvegeo_ageb": "0900700013026",
+      "proyecciones": {
+        "mat_2024_2025": 803,
+        "mat_2025_2026": 785,
+        "mat_2026_2027": 767,
+        "mat_2027_2028": 750,
+        "mat_2028_2029": 733,
+        "mat_2029_2030": 717,
+        "mat_2030_2031": 701,
+        "mat_2031_2032": 685,
+        "mat_2032_2033": 670,
+        "mat_2033_2034": 655,
+        "mat_2034_2035": 641,
+        "mat_2035_2036": 626
+      },
+      "cambio_total": -177,
+      "cambio_pct": -22.04,
+      "ccts": [
+        {
+          "cct": "09DPR0056Q",
+          "turno": "MATUTINO",
+          "nombre": "JESÚS NARVAEZ GALDEANO",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 569,
+            "mat_2025_2026": 556,
+            "mat_2026_2027": 543,
+            "mat_2027_2028": 531,
+            "mat_2028_2029": 519,
+            "mat_2029_2030": 508,
+            "mat_2030_2031": 497,
+            "mat_2031_2032": 485,
+            "mat_2032_2033": 475,
+            "mat_2033_2034": 464,
+            "mat_2034_2035": 454,
+            "mat_2035_2036": 444
+          }
+        },
+        {
+          "cct": "09DPR4509B",
+          "turno": "VESPERTINO",
+          "nombre": "JESÚS NARVAEZ GALDEANO",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 234,
+            "mat_2025_2026": 229,
+            "mat_2026_2027": 224,
+            "mat_2027_2028": 219,
+            "mat_2028_2029": 214,
+            "mat_2029_2030": 209,
+            "mat_2030_2031": 204,
+            "mat_2031_2032": 200,
+            "mat_2032_2033": 195,
+            "mat_2033_2034": 191,
+            "mat_2034_2035": 187,
+            "mat_2035_2036": 182
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 22,
+      "codigo_dga": "IP213",
+      "idinmueble": "801714",
+      "inmueble": "JOSÉ MARÍA VELASCO",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.324106,
+      "lon": -99.063421,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "090070001337A",
+      "proyecciones": {
+        "mat_2024_2025": 961,
+        "mat_2025_2026": 944,
+        "mat_2026_2027": 928,
+        "mat_2027_2028": 911,
+        "mat_2028_2029": 895,
+        "mat_2029_2030": 879,
+        "mat_2030_2031": 864,
+        "mat_2031_2032": 848,
+        "mat_2032_2033": 833,
+        "mat_2033_2034": 818,
+        "mat_2034_2035": 804,
+        "mat_2035_2036": 790
+      },
+      "cambio_total": -171,
+      "cambio_pct": -17.79,
+      "ccts": [
+        {
+          "cct": "09DES0275W",
+          "turno": "MATUTINO",
+          "nombre": "JOSÉ MARÍA VELASCO",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 616,
+            "mat_2025_2026": 605,
+            "mat_2026_2027": 595,
+            "mat_2027_2028": 584,
+            "mat_2028_2029": 574,
+            "mat_2029_2030": 563,
+            "mat_2030_2031": 554,
+            "mat_2031_2032": 544,
+            "mat_2032_2033": 534,
+            "mat_2033_2034": 524,
+            "mat_2034_2035": 515,
+            "mat_2035_2036": 506
+          }
+        },
+        {
+          "cct": "09DES4275X",
+          "turno": "VESPERTINO",
+          "nombre": "JOSÉ MARÍA VELASCO",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 345,
+            "mat_2025_2026": 339,
+            "mat_2026_2027": 333,
+            "mat_2027_2028": 327,
+            "mat_2028_2029": 321,
+            "mat_2029_2030": 316,
+            "mat_2030_2031": 310,
+            "mat_2031_2032": 304,
+            "mat_2032_2033": 299,
+            "mat_2033_2034": 294,
+            "mat_2034_2035": 289,
+            "mat_2035_2036": 284
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 23,
+      "codigo_dga": "IP233",
+      "idinmueble": "801734",
+      "inmueble": "JUVENTINO ROSAS",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Preescolar",
+      "lat": 19.378589,
+      "lon": -99.107463,
+      "principal": "Preescolar",
+      "cvegeo_ageb": "0900700010375",
+      "proyecciones": {
+        "mat_2024_2025": 136,
+        "mat_2025_2026": 131,
+        "mat_2026_2027": 126,
+        "mat_2027_2028": 121,
+        "mat_2028_2029": 117,
+        "mat_2029_2030": 112,
+        "mat_2030_2031": 108,
+        "mat_2031_2032": 104,
+        "mat_2032_2033": 99,
+        "mat_2033_2034": 95,
+        "mat_2034_2035": 92,
+        "mat_2035_2036": 88
+      },
+      "cambio_total": -48,
+      "cambio_pct": -35.29,
+      "ccts": [
+        {
+          "cct": "09DJN0389O",
+          "turno": "JORNADA AMPLIADA",
+          "nombre": "JUVENTINO ROSAS",
+          "nivel": "Preescolar",
+          "proyecciones": {
+            "mat_2024_2025": 136,
+            "mat_2025_2026": 131,
+            "mat_2026_2027": 126,
+            "mat_2027_2028": 121,
+            "mat_2028_2029": 117,
+            "mat_2029_2030": 112,
+            "mat_2030_2031": 108,
+            "mat_2031_2032": 104,
+            "mat_2032_2033": 99,
+            "mat_2033_2034": 95,
+            "mat_2034_2035": 92,
+            "mat_2035_2036": 88
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 24,
+      "codigo_dga": "IP311",
+      "idinmueble": "801812",
+      "inmueble": "PROFESORA DOLORES PASOS",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Preescolar",
+      "lat": 19.373733,
+      "lon": -99.065412,
+      "principal": "Preescolar",
+      "cvegeo_ageb": "0900700010426",
+      "proyecciones": {
+        "mat_2024_2025": 158,
+        "mat_2025_2026": 152,
+        "mat_2026_2027": 146,
+        "mat_2027_2028": 140,
+        "mat_2028_2029": 135,
+        "mat_2029_2030": 129,
+        "mat_2030_2031": 124,
+        "mat_2031_2032": 119,
+        "mat_2032_2033": 115,
+        "mat_2033_2034": 111,
+        "mat_2034_2035": 106,
+        "mat_2035_2036": 103
+      },
+      "cambio_total": -55,
+      "cambio_pct": -34.81,
+      "ccts": [
+        {
+          "cct": "09DJN0784P",
+          "turno": "JORNADA AMPLIADA",
+          "nombre": "PROFESORA DOLORES PASOS",
+          "nivel": "Preescolar",
+          "proyecciones": {
+            "mat_2024_2025": 158,
+            "mat_2025_2026": 152,
+            "mat_2026_2027": 146,
+            "mat_2027_2028": 140,
+            "mat_2028_2029": 135,
+            "mat_2029_2030": 129,
+            "mat_2030_2031": 124,
+            "mat_2031_2032": 119,
+            "mat_2032_2033": 115,
+            "mat_2033_2034": 111,
+            "mat_2034_2035": 106,
+            "mat_2035_2036": 103
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 25,
+      "codigo_dga": "IP392",
+      "idinmueble": "801892",
+      "inmueble": "TELESECUNDARIA 120",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Secundaria",
+      "lat": 19.384421,
+      "lon": -99.031136,
+      "principal": "Secundaria",
+      "cvegeo_ageb": "0900700010271",
+      "proyecciones": {
+        "mat_2024_2025": 197,
+        "mat_2025_2026": 193,
+        "mat_2026_2027": 191,
+        "mat_2027_2028": 187,
+        "mat_2028_2029": 184,
+        "mat_2029_2030": 180,
+        "mat_2030_2031": 177,
+        "mat_2031_2032": 174,
+        "mat_2032_2033": 171,
+        "mat_2033_2034": 168,
+        "mat_2034_2035": 165,
+        "mat_2035_2036": 162
+      },
+      "cambio_total": -35,
+      "cambio_pct": -17.77,
+      "ccts": [
+        {
+          "cct": "09DTV0120Z",
+          "turno": "MATUTINO",
+          "nombre": "TELESECUNDARIA 120",
+          "nivel": "Secundaria",
+          "proyecciones": {
+            "mat_2024_2025": 197,
+            "mat_2025_2026": 193,
+            "mat_2026_2027": 191,
+            "mat_2027_2028": 187,
+            "mat_2028_2029": 184,
+            "mat_2029_2030": 180,
+            "mat_2030_2031": 177,
+            "mat_2031_2032": 174,
+            "mat_2032_2033": 171,
+            "mat_2033_2034": 168,
+            "mat_2034_2035": 165,
+            "mat_2035_2036": 162
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 26,
+      "codigo_dga": "IP402",
+      "idinmueble": "801902",
+      "inmueble": "TICALLI",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Preescolar",
+      "lat": 19.323102,
+      "lon": -99.034521,
+      "principal": "Preescolar",
+      "cvegeo_ageb": "0900700013401",
+      "proyecciones": {
+        "mat_2024_2025": 385,
+        "mat_2025_2026": 370,
+        "mat_2026_2027": 356,
+        "mat_2027_2028": 342,
+        "mat_2028_2029": 329,
+        "mat_2029_2030": 316,
+        "mat_2030_2031": 304,
+        "mat_2031_2032": 292,
+        "mat_2032_2033": 281,
+        "mat_2033_2034": 270,
+        "mat_2034_2035": 259,
+        "mat_2035_2036": 249
+      },
+      "cambio_total": -136,
+      "cambio_pct": -35.32,
+      "ccts": [
+        {
+          "cct": "09DJN1227J",
+          "turno": "MATUTINO",
+          "nombre": "TICALLI",
+          "nivel": "Preescolar",
+          "proyecciones": {
+            "mat_2024_2025": 246,
+            "mat_2025_2026": 236,
+            "mat_2026_2027": 227,
+            "mat_2027_2028": 219,
+            "mat_2028_2029": 210,
+            "mat_2029_2030": 202,
+            "mat_2030_2031": 194,
+            "mat_2031_2032": 187,
+            "mat_2032_2033": 180,
+            "mat_2033_2034": 173,
+            "mat_2034_2035": 165,
+            "mat_2035_2036": 159
+          }
+        },
+        {
+          "cct": "09DJN1304Y",
+          "turno": "VESPERTINO",
+          "nombre": "TICALLI",
+          "nivel": "Preescolar",
+          "proyecciones": {
+            "mat_2024_2025": 139,
+            "mat_2025_2026": 134,
+            "mat_2026_2027": 129,
+            "mat_2027_2028": 123,
+            "mat_2028_2029": 119,
+            "mat_2029_2030": 114,
+            "mat_2030_2031": 110,
+            "mat_2031_2032": 105,
+            "mat_2032_2033": 101,
+            "mat_2033_2034": 97,
+            "mat_2034_2035": 94,
+            "mat_2035_2036": 90
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 27,
+      "codigo_dga": "IP477",
+      "idinmueble": "801976",
+      "inmueble": "MTRA. GUILLERMINA GONZÁLEZ GALICIA",
+      "alcaldia": "Iztapalapa",
+      "nivel": "Primaria",
+      "lat": 19.347965,
+      "lon": -99.07942,
+      "principal": "Primaria",
+      "cvegeo_ageb": "0900700014984",
+      "proyecciones": {
+        "mat_2024_2025": 520,
+        "mat_2025_2026": 508,
+        "mat_2026_2027": 497,
+        "mat_2027_2028": 486,
+        "mat_2028_2029": 475,
+        "mat_2029_2030": 465,
+        "mat_2030_2031": 454,
+        "mat_2031_2032": 443,
+        "mat_2032_2033": 433,
+        "mat_2033_2034": 424,
+        "mat_2034_2035": 415,
+        "mat_2035_2036": 405
+      },
+      "cambio_total": -115,
+      "cambio_pct": -22.12,
+      "ccts": [
+        {
+          "cct": "09DPR2839F",
+          "turno": "JORNADA AMPLIADA",
+          "nombre": "MTRA. GUILLERMINA GONZÁLEZ GALICIA",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 520,
+            "mat_2025_2026": 508,
+            "mat_2026_2027": 497,
+            "mat_2027_2028": 486,
+            "mat_2028_2029": 475,
+            "mat_2029_2030": 465,
+            "mat_2030_2031": 454,
+            "mat_2031_2032": 443,
+            "mat_2032_2033": 433,
+            "mat_2033_2034": 424,
+            "mat_2034_2035": 415,
+            "mat_2035_2036": 405
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 28,
+      "codigo_dga": "TP086",
+      "idinmueble": "802451",
+      "inmueble": "PROFR. VICTOR MANUEL MANZANO DELGADO",
+      "alcaldia": "Tlalpan",
+      "nivel": "Primaria",
+      "lat": 19.277161,
+      "lon": -99.235201,
+      "principal": "Primaria",
+      "cvegeo_ageb": "0901200010799",
+      "proyecciones": {
+        "mat_2024_2025": 1090,
+        "mat_2025_2026": 1068,
+        "mat_2026_2027": 1046,
+        "mat_2027_2028": 1025,
+        "mat_2028_2029": 1004,
+        "mat_2029_2030": 984,
+        "mat_2030_2031": 964,
+        "mat_2031_2032": 945,
+        "mat_2032_2033": 925,
+        "mat_2033_2034": 906,
+        "mat_2034_2035": 888,
+        "mat_2035_2036": 870
+      },
+      "cambio_total": -220,
+      "cambio_pct": -20.18,
+      "ccts": [
+        {
+          "cct": "09DPR2676L",
+          "turno": "MATUTINO",
+          "nombre": "PROFR. VICTOR MANUEL MANZANO DELGADO",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 653,
+            "mat_2025_2026": 640,
+            "mat_2026_2027": 627,
+            "mat_2027_2028": 614,
+            "mat_2028_2029": 601,
+            "mat_2029_2030": 589,
+            "mat_2030_2031": 578,
+            "mat_2031_2032": 566,
+            "mat_2032_2033": 554,
+            "mat_2033_2034": 543,
+            "mat_2034_2035": 532,
+            "mat_2035_2036": 521
+          }
+        },
+        {
+          "cct": "09DPR2675M",
+          "turno": "VESPERTINO",
+          "nombre": "PROFR. VICTOR MANUEL MANZANO DELGADO",
+          "nivel": "Primaria",
+          "proyecciones": {
+            "mat_2024_2025": 437,
+            "mat_2025_2026": 428,
+            "mat_2026_2027": 419,
+            "mat_2027_2028": 411,
+            "mat_2028_2029": 403,
+            "mat_2029_2030": 395,
+            "mat_2030_2031": 386,
+            "mat_2031_2032": 379,
+            "mat_2032_2033": 371,
+            "mat_2033_2034": 363,
+            "mat_2034_2035": 356,
+            "mat_2035_2036": 349
+          }
+        }
+      ]
+    },
+    {
+      "no_beta": 29,
+      "codigo_dga": "XC016",
+      "idinmueble": "802703",
+      "inmueble": "CENTRO DE ATENCIÓN MÚLTIPLE No. 41",
+      "alcaldia": "Xochimilco",
+      "nivel": "Especial - CAM",
+      "lat": 19.277383,
+      "lon": -99.11787,
+      "principal": "Especial - CAM",
+      "cvegeo_ageb": "0901300011385",
+      "proyecciones": {
+        "mat_2024_2025": 114,
+        "mat_2025_2026": 121,
+        "mat_2026_2027": 128,
+        "mat_2027_2028": 136,
+        "mat_2028_2029": 144,
+        "mat_2029_2030": 153,
+        "mat_2030_2031": 162,
+        "mat_2031_2032": 171,
+        "mat_2032_2033": 182,
+        "mat_2033_2034": 193,
+        "mat_2034_2035": 204,
+        "mat_2035_2036": 216
+      },
+      "cambio_total": 102,
+      "cambio_pct": 89.47,
+      "ccts": [
+        {
+          "cct": "09DML0050E",
+          "turno": "TIEMPO COMPLETO",
+          "nombre": "CENTRO DE ATENCIÓN MÚLTIPLE No. 41",
+          "nivel": "Especial - CAM",
+          "proyecciones": {
+            "mat_2024_2025": 114,
+            "mat_2025_2026": 121,
+            "mat_2026_2027": 128,
+            "mat_2027_2028": 136,
+            "mat_2028_2029": 144,
+            "mat_2029_2030": 153,
+            "mat_2030_2031": 162,
+            "mat_2031_2032": 171,
+            "mat_2032_2033": 182,
+            "mat_2033_2034": 193,
+            "mat_2034_2035": 204,
+            "mat_2035_2036": 216
+          }
+        }
+      ]
+    }
+  ]
+}

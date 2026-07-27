@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Visor de Proyecciones de Matrícula — Beta B</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Visor de Proyecciones de Matrícula</h1>
+      <p>Proyecto Beta B · Inmuebles con reforzamiento estructural</p>
+    </div>
+    <button id="downloadBtn" class="btn">Descargar CSV</button>
+  </header>
+
+  <section class="stats" aria-label="Resumen">
+    <article><strong id="statInmuebles">—</strong><span>Inmuebles</span></article>
+    <article><strong id="statCct">—</strong><span>CCT</span></article>
+    <article><strong id="statBase">—</strong><span>Matrícula base</span></article>
+    <article><strong id="statYear">—</strong><span id="statYearLabel">Matrícula seleccionada</span></article>
+    <article><strong id="statChange">—</strong><span>Variación</span></article>
+  </section>
+
+  <main class="layout">
+    <aside class="panel controls">
+      <label>Buscar inmueble, CCT o DGA
+        <input id="searchInput" type="search" placeholder="Ej. Julio Verne, 09DES..., IP231" autocomplete="off" />
+      </label>
+      <label>Alcaldía
+        <select id="alcaldiaSelect"><option value="">Todas</option></select>
+      </label>
+      <label>Nivel
+        <select id="nivelSelect"><option value="">Todos</option></select>
+      </label>
+      <label>Año proyectado
+        <select id="yearSelect"></select>
+      </label>
+      <div class="legend">
+        <h2>Simbología</h2>
+        <p><i class="dot growth"></i>Crecimiento mayor a 5 %</p>
+        <p><i class="dot stable"></i>Estabilidad entre −5 % y 5 %</p>
+        <p><i class="dot decline"></i>Disminución mayor a 5 %</p>
+      </div>
+      <button id="clearBtn" class="btn secondary">Limpiar filtros</button>
+      <p id="resultCount" class="muted"></p>
+    </aside>
+
+    <section id="map" aria-label="Mapa de inmuebles"></section>
+
+    <aside class="panel detail" id="detailPanel">
+      <div id="emptyDetail" class="empty-state">
+        <h2>Selecciona un inmueble</h2>
+        <p>Haz clic en un marcador para consultar su matrícula, tendencia y CCT asociados.</p>
+      </div>
+      <div id="detailContent" hidden>
+        <div class="detail-heading">
+          <span id="detailBadge" class="badge"></span>
+          <h2 id="detailName"></h2>
+          <p id="detailMeta" class="muted"></p>
+        </div>
+        <div class="detail-cards">
+          <article><span>Base 2024–2025</span><strong id="detailBase"></strong></article>
+          <article><span id="detailYearLabel"></span><strong id="detailYear"></strong></article>
+          <article><span>Variación</span><strong id="detailVariation"></strong></article>
+        </div>
+        <canvas id="trendChart" height="180"></canvas>
+        <h3>CCT asociados</h3>
+        <div id="cctList" class="cct-list"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
